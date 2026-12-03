@@ -1,9 +1,0 @@
-{
-  "id": "pdf-sticky-notes",
-  "name": "PDF-style Sticky Notes",
-  "version": "1.5.0",
-  "minAppVersion": "1.5.0",
-  "description": "PDF-XChange style sticky notes: select text, add a yellow note icon, click for a popup, hover for a preview.",
-  "author": "you",
-  "isDesktopOnly": false
-}
