@@ -1,0 +1,9 @@
+{
+  "id": "pdf-sticky-notes",
+  "name": "PDF-style Sticky Notes",
+  "version": "1.5.1",
+  "minAppVersion": "1.8.7",
+  "description": "Add PDF-style sticky notes to text in your Markdown notes, with a note icon, a popup editor and a hover preview.",
+  "author": "AMGlass",
+  "isDesktopOnly": false
+}
